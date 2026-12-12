@@ -1,0 +1,2 @@
+# Draft "Data and code availability" statement (edit after depositing)
+"The code, the evidence bundle (protocols, split manifests, frozen configuration hashes, per-comparison statistics and the claim register mapping every reported number to its source file) and the analysis scripts are available at [GitHub URL] and archived at [Zenodo DOI]. Trained checkpoints and per-image predictions are archived at [DOI/URL] with SHA-256 hashes. CIFAR-100 and Tiny-ImageNet are publicly available."

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.onnx
+checkpoints/
+data/raw/
+seed_study*/
+.DS_Store

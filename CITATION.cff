@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BRAQ-Edge: budget-constrained joint low-rank factorization and mixed-precision quantization for compact CNNs"
+authors:
+  - family-names: "[FAMILY NAME]"
+    given-names: "[GIVEN NAME]"
+    orcid: "[ORCID URL]"
+version: "[x.y.z]"
+date-released: "[YYYY-MM-DD]"
+repository-code: "[GITHUB URL]"
+doi: "[ZENODO DOI]"
+license: "[LICENSE]"
